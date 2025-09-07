@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematical Sunflower Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Mathematical Sunflower Generator</h1>
+            <p>Explore the beauty of mathematics in nature through the golden angle and Fibonacci spirals</p>
+        </header>
+
+        <div class="main-content">
+            <div class="canvas-section">
+                <canvas id="sunflowerCanvas" width="600" height="600"></canvas>
+                <div class="canvas-controls">
+                    <button id="generateBtn" class="btn btn--primary">Generate New Sunflower</button>
+                    <button id="animateBtn" class="btn btn--secondary">Toggle Animation</button>
+                </div>
+            </div>
+
+            <div class="controls-section">
+                <div class="card">
+                    <div class="card__header">
+                        <h3>Customize Your Sunflower</h3>
+                    </div>
+                    <div class="card__body">
+                        <div class="control-group">
+                            <label for="seedCount" class="form-label">Number of Seeds: <span id="seedCountValue">1000</span></label>
+                            <input type="range" id="seedCount" class="form-control" min="500" max="2000" value="1000" step="50">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="petalCount" class="form-label">Number of Petals: <span id="petalCountValue">21</span></label>
+                            <select id="petalCount" class="form-control">
+                                <option value="13">13</option>
+                                <option value="21" selected>21</option>
+                                <option value="34">34</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="petalLength" class="form-label">Petal Length: <span id="petalLengthValue">120</span></label>
+                            <input type="range" id="petalLength" class="form-control" min="80" max="180" value="120" step="10">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="seedScale" class="form-label">Seed Density: <span id="seedScaleValue">3</span></label>
+                            <input type="range" id="seedScale" class="form-control" min="2" max="5" value="3" step="0.1">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="petalColor" class="form-label">Petal Color</label>
+                            <input type="color" id="petalColor" class="form-control" value="#FFD700">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="centerColor" class="form-label">Center Color</label>
+                            <input type="color" id="centerColor" class="form-control" value="#8B4513">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card__header">
+                        <h3>Mathematical Principles</h3>
+                    </div>
+                    <div class="card__body">
+                        <div class="math-info">
+                            <h4>Golden Angle</h4>
+                            <p><code>φ = π × (3 - √5) ≈ 137.508°</code></p>
+                            <p>The golden angle creates the most efficient packing of seeds in nature.</p>
+
+                            <h4>Spiral Formula</h4>
+                            <p><code>r = a × √n, θ = n × φ</code></p>
+                            <p>Where r is radius, n is seed number, and θ is angle.</p>
+
+                            <h4>Fibonacci in Nature</h4>
+                            <p>Sunflowers typically have 21, 34, or 55 petals - all Fibonacci numbers!</p>
+
+                            <div class="current-stats">
+                                <h4>Current Sunflower Stats</h4>
+                                <div class="stats-grid">
+                                    <div class="stat">
+                                        <span class="stat-label">Seeds:</span>
+                                        <span id="currentSeeds">1000</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-label">Petals:</span>
+                                        <span id="currentPetals">21</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-label">Golden Angle:</span>
+                                        <span>137.508°</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
